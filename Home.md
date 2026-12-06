@@ -1,70 +1,58 @@
-# Linux Simulation System GUI
+# Deepin Desktop Portfolio
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Linux-Simulaing-System-GUI/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Linux-Simulaing-System-GUI/actions)
-[![License](https://img.shields.io/github/license/dawidolko/Linux-Simulaing-System-GUI)](https://github.com/dawidolko/Linux-Simulaing-System-GUI/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/Linux-Simulaing-System-GUI?style=social)](https://github.com/dawidolko/Linux-Simulaing-System-GUI/stargazers)
+A portfolio and blog shaped like the Deepin Linux desktop, built with Vue 2, Vuetify and Tailwind CSS. After a login screen, the desktop opens windows that can be moved, resized, minimised and stacked. The apps include a folder browser over a virtual file system, a text viewer that renders markdown blog posts, a toy terminal, a music player, settings, a browser window and a VS Code window.
 
-## Overview
+The site is fully static: blog posts are converted to JSON files by a Python script, and the Vue build is written to `docs/`, which GitHub Pages serves. It is not affiliated with Deepin.
 
-A fully customizable portfolio website that recreates the Linux desktop experience entirely in the browser. Built with React and JavaScript, this single-page application simulates a complete operating system interface with draggable windows, application launcher, terminal, themed applications, wallpapers, and more.
+**Live demo:** https://linux.dawidolko.pl
 
-### Key Features
+## Credits and licence
 
-- 🐧 **Authentic Linux UI** - Pixel-perfect desktop experience
-- 📱 **Responsive Design** - Works on desktop and mobile devices
-- 🎨 **Customizable Themes** - Change wallpapers and color schemes
-- 🪟 **Draggable Windows** - Fully interactive window management
-- 📂 **Built-in Applications** - Terminal, File Manager, Text Editor, and more
-- 🔐 **Lock Screen** - Authentic login experience
-- 📋 **Context Menus** - Right-click functionality
-- ⚙️ **Settings Panel** - Customize your experience
-- 🌐 **PWA Support** - Install as a progressive web app
+This repository is a modified version of [GoodManWEN.github.io](https://github.com/GoodManWEN/GoodManWEN.github.io) by [GoodManWEN](https://github.com/GoodManWEN), Copyright (C) 2021 GoodManWEN. The whole work is under the **GNU Affero General Public License v3.0** ([LICENSE](https://github.com/dawidolko/Linux-Simulaing-System-GUI/blob/main/LICENSE), `"license": "AGPL-3.0-only"` in `package.json`). The README states that most of the application code is the original author's, and that the blog posts and the terminal prompt are still his.
 
-## Technology Stack
+The README section [Changes from the original](https://github.com/dawidolko/Linux-Simulaing-System-GUI#-changes-from-the-original) lists what Dawid Olko changed since March 2024, including:
 
-- **React** - Frontend framework
-- **JavaScript** - Core programming language
-- **CSS3** - Styling and animations
-- **HTML5** - Markup structure
-- **PWA** - Progressive Web App capabilities
+- refactored the window, folder, text, sidebar and store code and fixed window dragging
+- added an accessibility panel, reduced-motion support, labels and a page heading
+- added canonical and social tags, `robots.txt`, a sitemap, `llms.txt` and a 404 page
+- self-hosted fonts and icons, converted images to WebP
+- replaced the music playlist with public-domain Chopin recordings
+- replaced the original author's profile in the About window and added a credits page and licence notices
 
-## Project Structure
+Fonts, icons and music have their own licences, listed in [`CREDITS.md`](https://github.com/dawidolko/Linux-Simulaing-System-GUI/blob/main/CREDITS.md).
 
-```
-Linux-Simulaing-System-GUI/
-├── src/
-│   ├── components/
-│   ├── apps/
-│   ├── styles/
-│   └── assets/
-├── public/
-└── README.md
-```
+## Features
 
-## Quick Start
+- Login page, shutdown screen and an on-screen keyboard component
+- Desktop icons, bottom taskbar, side bar and right-click context menus
+- Windows that move, resize, minimise, close and keep a stacking order (managed in Vuex)
+- Folder window over a virtual file tree loaded from `map.json`
+- Text window that renders markdown posts with `markdown-it-vue`
+- Toy terminal with `ls`, `cd`, `cat`, `clear` and `halt`
+- Music player (`vue-aplayer`) with a playlist from `musics.json`
+- Direct links to posts via `/desktop/post/:postfilename`
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/Linux-Simulaing-System-GUI.git
+## Tech stack
 
-# Navigate to project
-cd Linux-Simulaing-System-GUI
+From [`package.json`](https://github.com/dawidolko/Linux-Simulaing-System-GUI/blob/main/package.json):
 
-# Install dependencies
-npm install
+| Area | Packages |
+| --- | --- |
+| Framework | Vue 2.6.12, Vue Router 3, Vuex 3 |
+| UI | Vuetify 2, Tailwind CSS 2 (PostCSS 7 compat build), Sass |
+| Data | Axios 0.21, `vue-axios` |
+| Content | `markdown-it-vue`, `vue-aplayer`, `vue-wechat-title` |
+| Build | Vue CLI 4.5, Babel, ESLint 6 |
+| Blog generator | Python 3 (`generate.py`, standard library only) |
 
-# Run development server
-npm start
+## Related projects
 
-# Build for production
-npm run build
-```
+Four desktop-simulator portfolios share this idea: [Windows](https://github.com/dawidolko/Windows-Simulaing-System-GUI), [Ubuntu](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI), [macOS](https://github.com/dawidolko/Macos-Simulaing-System-GUI) and Deepin Linux (this repo).
 
-## Author
+## Pages
 
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]

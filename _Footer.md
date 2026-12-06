@@ -1,0 +1,1 @@
+[Dawid Olko](https://dawidolko.pl) · Licence: [AGPL-3.0](https://github.com/dawidolko/Linux-Simulaing-System-GUI/blob/main/LICENSE) · Support: [GitHub Sponsors](https://github.com/sponsors/dawidolko) · [Buy Coffee](https://buycoffee.to/dawidolko)
