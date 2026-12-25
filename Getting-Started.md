@@ -26,6 +26,8 @@ npm run lint    # vue-cli-service lint
 
 There is no test script.
 
+<img src="https://raw.githubusercontent.com/dawidolko/Linux-Simulaing-System-GUI/main/docs/readme/mobile.webp" alt="Deepin Desktop Portfolio on a phone" width="300">
+
 ## Updating blog posts
 
 Posts are markdown files under `blog/`. After changing them, regenerate the static data and rebuild:

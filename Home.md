@@ -1,5 +1,7 @@
 # Deepin Desktop Portfolio
 
+![Deepin Desktop Portfolio: a picture of the project above a band with its logo, its name and linux.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Linux-Simulaing-System-GUI/images/banner.jpg)
+
 A portfolio and blog shaped like the Deepin Linux desktop, built with Vue 2, Vuetify and Tailwind CSS. After a login screen, the desktop opens windows that can be moved, resized, minimised and stacked. The apps include a folder browser over a virtual file system, a text viewer that renders markdown blog posts, a toy terminal, a music player, settings, a browser window and a VS Code window.
 
 The site is fully static: blog posts are converted to JSON files by a Python script, and the Vue build is written to `docs/`, which GitHub Pages serves. It is not affiliated with Deepin.
@@ -31,6 +33,8 @@ Fonts, icons and music have their own licences, listed in [`CREDITS.md`](https:/
 - Toy terminal with `ls`, `cd`, `cat`, `clear` and `halt`
 - Music player (`vue-aplayer`) with a playlist from `musics.json`
 - Direct links to posts via `/desktop/post/:postfilename`
+
+![Deepin Desktop Portfolio on a desktop screen](https://raw.githubusercontent.com/dawidolko/Linux-Simulaing-System-GUI/main/docs/readme/desktop.webp)
 
 ## Tech stack
 
